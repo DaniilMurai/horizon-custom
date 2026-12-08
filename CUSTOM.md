@@ -2,7 +2,7 @@
 
 This repository is an **unofficial** build of [Horizon](https://gitlab.com/horizon-rust/horizon)
 (Minecraft: Java Edition rewritten in Rust). It is not made, endorsed or supported by the Horizon
-project. The code is Horizon's, under its MIT licence ([LICENSE](LICENSE)), with a few changes on top.
+project. The code is Horizon's, under its licence, LGPL-3.0-or-later ([LICENSE](LICENSE)), with a few changes on top.
 
 ## Branches
 
