@@ -14,7 +14,7 @@
 # Exit codes: 0 done (or nothing to do), 2 conflicts, 3 the checks failed, 1 anything else.
 set -euo pipefail
 
-OFFICIAL_URL=${OFFICIAL_URL:-https://github.com/horizon-rust/horizon.git}
+OFFICIAL_URL=${OFFICIAL_URL:-https://gitlab.com/horizon-rust/horizon.git}
 cd "$(git rev-parse --show-toplevel)"
 
 mode=merge

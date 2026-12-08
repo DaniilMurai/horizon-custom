@@ -37,7 +37,7 @@ jobs:
       - name: Only our workflows run here
         run: |
           gh workflow list --all --json id,path,state \
-            --jq '.[] | select(.state == "active" and (.path | startswith(".github/workflows/custom-") | not)) | "\(.id) \(.path)"' |
+            --jq '.[] | select(.state == "active" and (.path | startswith(".github/workflows/")) and (.path | startswith(".github/workflows/custom-") | not)) | "\(.id) \(.path)"' |
             while read -r id path; do
               echo "disabling $path"
               gh workflow disable "$id"
@@ -56,7 +56,7 @@ jobs:
             exit 0
           fi
           {
-            echo "Horizon released [$tag](https://github.com/horizon-rust/horizon/releases/tag/$tag), and main does not have it yet."
+            echo "Horizon released [$tag](https://gitlab.com/horizon-rust/horizon/-/tags/$tag), and main does not have it yet."
             echo
             echo '```'
             cat check.log
